@@ -86,3 +86,11 @@ MSG_USETHEMECONFIGFOR
 Themaconfiguratie gebruiken voor..
 ; Use theme configuration for..
 ;
+MSG_SELECTEDSTYLE
+Stijl:
+; Style:
+;
+MSG_SELECTEDSIZE
+Grootte:
+; Size:
+;

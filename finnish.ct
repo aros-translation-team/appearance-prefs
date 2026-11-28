@@ -86,3 +86,11 @@ MSG_USETHEMECONFIGFOR
 Käytä teeman asetuksia kohteille..
 ; Use theme configuration for..
 ;
+MSG_SELECTEDSTYLE
+Tyyli:
+; Style:
+;
+MSG_SELECTEDSIZE
+Koko:
+; Size:
+;

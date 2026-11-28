@@ -62,3 +62,9 @@ Use the display's highest mode instead
 MSG_USETHEMECONFIGFOR (//)
 Use theme configuration for..
 ;
+MSG_SELECTEDSTYLE (//)
+Style:
+;
+MSG_SELECTEDSIZE (//)
+Size:
+;

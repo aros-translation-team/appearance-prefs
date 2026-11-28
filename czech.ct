@@ -85,3 +85,11 @@ MSG_USETHEMECONFIGFOR
 Pou¾ít nastavení motivu pro..
 ; Use theme configuration for..
 ;
+MSG_SELECTEDSTYLE
+Styl:
+; Style:
+;
+MSG_SELECTEDSIZE
+Velikost:
+; Size:
+;

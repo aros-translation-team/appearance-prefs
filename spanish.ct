@@ -87,3 +87,11 @@ MSG_USETHEMECONFIGFOR
 Usar la configuración del tema para..
 ; Use theme configuration for..
 ;
+MSG_SELECTEDSTYLE
+Estilo:
+; Style:
+;
+MSG_SELECTEDSIZE
+Tamaño:
+; Size:
+;

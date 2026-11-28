@@ -87,3 +87,11 @@ MSG_USETHEMECONFIGFOR
 Erabili gaiaren konfigurazioa honetarako..
 ; Use theme configuration for..
 ;
+MSG_SELECTEDSTYLE
+Estiloa:
+; Style:
+;
+MSG_SELECTEDSIZE
+Tamaina:
+; Size:
+;

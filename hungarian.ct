@@ -86,3 +86,11 @@ MSG_USETHEMECONFIGFOR
 Témabeállítások használata ehhez..
 ; Use theme configuration for..
 ;
+MSG_SELECTEDSTYLE
+Stílus:
+; Style:
+;
+MSG_SELECTEDSIZE
+Méret:
+; Size:
+;

@@ -87,3 +87,11 @@ MSG_USETHEMECONFIGFOR
 Þunlar için tema yapýlandýrmasýný kullan..
 ; Use theme configuration for..
 ;
+MSG_SELECTEDSTYLE
+Stil:
+; Style:
+;
+MSG_SELECTEDSIZE
+Boyut:
+; Size:
+;
